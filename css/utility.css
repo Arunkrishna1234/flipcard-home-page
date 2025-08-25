@@ -1,0 +1,27 @@
+.text-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+}
+.btn {
+  padding: 5px 10px;
+  color: white;
+  background-color: var(--main-bg-colour);
+  border: 2px solid white;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.btn:hover {
+  color: rgb(0, 139, 35);
+  font-size: bolder;
+}
+.my-1 {
+  margin: 5px 0;
+}
+.my-2 {
+  margin: 30px 0;
+}
+.text-center {
+  text-align: center;
+}

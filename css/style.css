@@ -1,0 +1,87 @@
+:root {
+  --main-bg-colour: #2874f0;
+}
+* {
+  padding: 8px;
+  margin: 0;
+}
+nav {
+  display: flex;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logo img {
+  width: 88px;
+  padding: 0 25px;
+}
+.container {
+  min-height: calc(100vh - 58px - 12vh);
+}
+.search {
+  display: flex;
+  align-items: center;
+}
+.search input {
+  width: 30vw;
+  height: 27px;
+  border-radius: 5px;
+  margin: 0 16px 0 56px;
+}
+.slider img {
+  width: 1550px;
+  height: 265px;
+}
+.slider {
+  margin: auto;
+  width: 80vw;
+  margin: 12px 0;
+  overflow: hidden;
+}
+.card {
+  max-width: 91vw;
+  margin: auto;
+  padding: 0;
+}
+.card-item {
+  display: inline-flex;
+  justify-content: center;
+  flex-direction: column;
+  margin: 0, 20px;
+}
+.cards {
+  display: flex;
+  overflow: hidden;
+  margin: 37px auto;
+  align-items: center;
+  justify-content: center;
+}
+header {
+  height: 58px;
+  background-color: var(--main-bg-colour);
+  border: 2px solid black;
+}
+nav ul {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  align-content: center;
+}
+nav ul li {
+  list-style: none;
+  padding: 0 28px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+nav ul li a:hover {
+  color: darkblue;
+  font-size: bolder;
+}
+footer {
+  height: 10vh;
+  background-color: var(--main-bg-colour);
+  color: white;
+}
